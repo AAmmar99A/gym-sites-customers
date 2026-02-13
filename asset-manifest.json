@@ -1,21 +1,21 @@
 {
   "files": {
-    "main.css": "/static/css/main.00f5522c.css",
-    "main.js": "/static/js/main.6b35d6a7.js",
-    "static/js/453.65c13a37.chunk.js": "/static/js/453.65c13a37.chunk.js",
-    "static/media/gym station hero.jpg": "/static/media/gym station hero.bbaf3993aa53212bfcda.jpg",
-    "static/media/Gym station logo.jpg": "/static/media/Gym station logo.3683624a8e3ce4b30362.jpg",
-    "static/media/instagram.svg": "/static/media/instagram.a0a9a83448ddb5827d70493a84d37806.svg",
-    "static/media/whatsapp.svg": "/static/media/whatsapp.6b1cea7ff7a64568d1aa948a79a5d8d7.svg",
-    "static/media/telegram.svg": "/static/media/telegram.7b32e0699fa280a656aa08186d1e6bd5.svg",
-    "static/media/facebook.svg": "/static/media/facebook.0119c04912db915deedb1f6a94119fe4.svg",
-    "index.html": "/index.html",
-    "main.00f5522c.css.map": "/static/css/main.00f5522c.css.map",
-    "main.6b35d6a7.js.map": "/static/js/main.6b35d6a7.js.map",
-    "453.65c13a37.chunk.js.map": "/static/js/453.65c13a37.chunk.js.map"
+    "main.css": "./static/css/main.00f5522c.css",
+    "main.js": "./static/js/main.5738cbc4.js",
+    "static/js/453.65c13a37.chunk.js": "./static/js/453.65c13a37.chunk.js",
+    "static/media/gym station hero.jpg": "./static/media/gym station hero.bbaf3993aa53212bfcda.jpg",
+    "static/media/Gym station logo.jpg": "./static/media/Gym station logo.3683624a8e3ce4b30362.jpg",
+    "static/media/instagram.svg": "./static/media/instagram.a0a9a83448ddb5827d70493a84d37806.svg",
+    "static/media/whatsapp.svg": "./static/media/whatsapp.6b1cea7ff7a64568d1aa948a79a5d8d7.svg",
+    "static/media/telegram.svg": "./static/media/telegram.7b32e0699fa280a656aa08186d1e6bd5.svg",
+    "static/media/facebook.svg": "./static/media/facebook.0119c04912db915deedb1f6a94119fe4.svg",
+    "index.html": "./index.html",
+    "main.00f5522c.css.map": "./static/css/main.00f5522c.css.map",
+    "main.5738cbc4.js.map": "./static/js/main.5738cbc4.js.map",
+    "453.65c13a37.chunk.js.map": "./static/js/453.65c13a37.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.00f5522c.css",
-    "static/js/main.6b35d6a7.js"
+    "static/js/main.5738cbc4.js"
   ]
 }
